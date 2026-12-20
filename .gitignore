@@ -1,0 +1,14 @@
+*.json
+!railway.json
+*.json.tmp
+*.json.lock
+*.bak
+*.pyc
+*.so
+__pycache__/
+.api_key_once
+.env
+.env.*
+.venv/
+venv/
+teams/
